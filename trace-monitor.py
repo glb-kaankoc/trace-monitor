@@ -12,7 +12,7 @@ from urllib.parse import urlparse
 
 # --- AYARLAR ---
 # PROXY AYARLARINI BURADA DUZENLEMEYI UNUTMA!
-PROXY_FULL_URL = "http://fwbrnservis:9yd5D5yR@10.12.50.52:8080"
+PROXY_FULL_URL = "http://username:password@10.20.30.40:8080"
 MAX_WORKERS = 1
 TARGET_URLS = ["https://cx.trendyol.com", "https://www.google.com"]
 
